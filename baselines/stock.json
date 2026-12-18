@@ -1,0 +1,26 @@
+{
+  "provenance": "Hardware inventory report, 2026-12-18; not independently verified",
+  "platform": "Windows native",
+  "pytorch": "2.8.0",
+  "cuda": "12.8",
+  "gemm": {
+    "unit": "TFLOPS",
+    "repetitions": 7,
+    "statistic": "median",
+    "n4096": {
+      "fp32": 8.06,
+      "tf32": 16.06,
+      "fp16_fp32_acc": 31.95,
+      "bf16": 32.31,
+      "fp16_fp16_acc": 52.12
+    },
+    "n8192": {
+      "fp32": 7.87,
+      "tf32": 16.19,
+      "fp16_fp32_acc": 33.31,
+      "bf16": 33.57,
+      "fp16_fp16_acc": 49.17
+    }
+  },
+  "memory_copy_gb_s": 245.88
+}
